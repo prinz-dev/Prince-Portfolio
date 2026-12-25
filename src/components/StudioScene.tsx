@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Sparkles } from 'lucide-react';
 import StudioPortrait from './StudioPortrait';
 import scene from '../assets/images/hermione-studio-backdrop.webp';
-import portraitCutout from '../assets/images/prince_real_cutout.png';
+import portraitCutout from '../assets/images/hermione-studio-dark-clean.webp';
 import obsidian from '../assets/images/hermione-studio-obsidian.webp';
 import silver from '../assets/images/hermione-studio-silver-soft.webp';
 

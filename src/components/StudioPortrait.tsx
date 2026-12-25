@@ -169,6 +169,10 @@ export default function StudioPortrait({ name, baseUrl, revealUrl, showAlternate
       onPointerEnter={move} onPointerMove={move} onPointerLeave={stop} onPointerCancel={stop}
       onClick={() => { stop(); onToggle(); }}>
       <img ref={baseRef} src={baseUrl} alt={`${name} seated in the studio`} draggable={false} className="studio-portrait-base" />
+      <svg className="studio-forehead-shadow" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path className="studio-forehead-shadow-soft" d="M48 11.33 C51.1 11.55 53.6 11.86 55.7 11.86 C57.7 11.86 59 11.44 60.1 11.12" />
+        <path className="studio-forehead-shadow-edge" d="M48 11.33 C51.1 11.55 53.6 11.86 55.7 11.86 C57.7 11.86 59 11.44 60.1 11.12" />
+      </svg>
       <img src={revealUrl} alt="" draggable={false} className="studio-portrait-preview" />
       <canvas ref={canvasRef} aria-hidden="true" className="studio-portrait-canvas" />
     </button>
