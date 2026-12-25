@@ -323,12 +323,6 @@
   color: var(--p-f5f4f9);
   background: var(--p-1b1926);
 }
-.portfolio-nav-links .portfolio-contact-link {
-  color: var(--p-0b0a10);
-  background: var(--p-f5f4f9);
-  padding-inline: 15px;
-}
-.portfolio-nav-links .portfolio-contact-link:hover { opacity: .8; }
 .portfolio-icon-button {
   display: inline-flex;
   align-items: center;

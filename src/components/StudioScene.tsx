@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Sparkles } from 'lucide-react';
 import StudioPortrait from './StudioPortrait';
 import scene from '../assets/images/hermione-studio-backdrop.webp';
-import portraitCutout from '../assets/images/hermione-studio-dark-clean.webp';
+import portraitCutout from '../assets/images/prince_real_cutout.png';
 import obsidian from '../assets/images/hermione-studio-obsidian.webp';
 import silver from '../assets/images/hermione-studio-silver-soft.webp';
 
@@ -23,7 +23,7 @@ export default function StudioScene({ theme }: { theme: 'light' | 'dark' }) {
       <div className="studio-intro">
         <p className="studio-eyebrow">Portfolio</p>
         <h1><span>Prince</span> <span>Hermione</span></h1>
-        <p className="studio-intro-caption">Studio portrait</p>
+        <p className="studio-intro-caption">Information Technology</p>
       </div>
       <button type="button" className="studio-aura-control" onClick={toggle} aria-pressed={showAlternate}>
         <span className="studio-aura-icon"><Sparkles size={18} strokeWidth={1.6} /></span>

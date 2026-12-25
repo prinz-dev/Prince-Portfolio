@@ -23,9 +23,7 @@ export default function Header({ theme, onToggleTheme }: HeaderProps) {
         </a>
         <nav aria-label="Primary navigation" className="portfolio-nav-links">
           {NAV_LINKS.map(({ href, label }) => (
-            <a key={href} href={href} className={label === 'Contact' ? 'portfolio-contact-link' : undefined}>
-              {label}
-            </a>
+            <a key={href} href={href}>{label}</a>
           ))}
         </nav>
         <div className="portfolio-nav-actions">
